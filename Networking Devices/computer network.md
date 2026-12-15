@@ -37,3 +37,8 @@ Switches have lot of interfaces or ports to connect many end hosts (usually 24)
 In switch not only pc connected there are alsot the many devices like printers laptops ect...
  *Do not provide connectivity between lans or over the network*
 
+![](../image.webp)
+fdudg
+
+
+
