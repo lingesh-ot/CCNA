@@ -20,6 +20,16 @@
               "icon": "lucide-file",
               "title": "computer network"
             }
+          },
+          {
+            "id": "03e09195c0938226",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ]
       }
@@ -188,6 +198,7 @@
   },
   "active": "bdbe495c4ac770b2",
   "lastOpenFiles": [
+    "Networking Devices/computer network.md",
     "Pasted image 20261215221126.png",
     "Pasted image 20261215221112.png",
     "Pasted image 20261215221053.png",
@@ -197,9 +208,7 @@
     "Pasted image 20261215221950.png",
     "Pasted image 20261215222650.png",
     "image.webp",
-    "Networking Devices/computer network.md",
     "Pasted image 20261215221216.png",
-    "Pasted image 20261215221156.png",
     "Untitled.canvas",
     "Networking Devices",
     "Networking Devices.md",

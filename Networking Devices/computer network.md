@@ -7,7 +7,6 @@ these are the network nodes which allows them to share the resources.
 
 
 **Building a network
-![[Pasted image 20261215221347.png]]
 	these two pc here are the sample networks which they share the resources with each other.
 	eg:
 	the pc1 shares the resources (image.png)  to the pc2.
@@ -20,7 +19,6 @@ A client is a device that access a service made available by a server.
 A server is a device that provides functions or services for the client .
 
 **Servers and Clients**
-![[Pasted image 20261215221950.png]]
 Here the computer travels via the internet to access the youtube video via various nodes on the internet .
 here the server is which provide the service.
 
@@ -31,7 +29,6 @@ here the server is which provide the service.
 the pc that we saw before cannot connect to the internet directly it actually connect to the various devices it initially connect to the device called as switch,
 Switches have lot of interfaces or ports to connect many end hosts (usually 24)
 *switches are used to forward traffic to within a lan(a local area network) *
-![[Pasted image 20261215222650.png]]
 
 In switch not only pc connected there are alsot the many devices like printers laptops ect...
  *Do not provide connectivity between lans or over the network*
