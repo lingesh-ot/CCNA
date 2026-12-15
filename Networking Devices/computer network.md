@@ -5,17 +5,16 @@ what is nodes?
 ![](../image-1.webp)
  
 these are the network nodes which allows them to share the resources.
-  Building a network
+ Building a network
 
-	these two pc here are the sample networks which they share the resources with        each other.
+        these two pc here are the sample networks which they share the resources with  each other.
 	eg:
 	the pc1 shares the resources (image.png)  to the pc2.
 	here the pc1 is act as a server and the pc2 act as a clients
-	
  
 
+ 🟣** Servers and Clients**==
 
-                     🟣** Servers and Clients**==
 
 
 ![](../image-3.webp)
@@ -55,3 +54,30 @@ if the pc1 wants the file from the server1 on the tokyo branch
 4.then the r2 sents the request to the Sw2 the SRV1.
 
 ![](../image-7.webp)
+                     ==🟣**Firewall**==
+	![](../image-8.webp)
+	"the data that travel on the internet will also expose to the hacker
+those hackers penetrate inside the local area network and the network exposed to be hacked.
+*to avoid this there is a special device called as the firewall*
+there are two types of firewalls namely
+1.the software firewall(which was installed on the laptop ,pc)
+2.the hardware firewall (a seperate device which is used to monitor the traffic that come across the network)
+![](../image-9.webp)
+*the firewall should be placed inside or outside the network*
+
+there is also modern firewall which also called  a next generation firewall -> which has things likes ips, ids
+IPS->intrusion prevention system.
+IDS->intrusion detection system.
+
+@firewalls monitors and control network traffic based on the configured rules
+@can be placed inside the network or outside the network (before it reaches the router or 'after reaches the router)
+@firewalls are known as next genereation firewalls when they include more modern and advanced filtering capabilities.
+
+
+1.Network Firewalls
+are hardware devices that filter traffic between networks
+
+2.Host Based Firewall
+are software applications that filter traffic entering and exiting a host machine like pc,laptop etc...
+
+

@@ -31,8 +31,7 @@
               "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -197,8 +196,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "03e09195c0938226",
+  "active": "bdbe495c4ac770b2",
   "lastOpenFiles": [
+    "image-9.webp",
+    "image-8.webp",
     "Networking Devices/computer network.md",
     "image-7.webp",
     "image-6.webp",
@@ -209,7 +210,6 @@
     "Pasted image 20261215221216.png",
     "Pasted image 20261215221156.png",
     "Pasted image 20261215221126.png",
-    "image-1.webp",
     "Untitled.canvas",
     "Networking Devices",
     "Networking Devices.md",
