@@ -31,7 +31,8 @@
               "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -196,20 +197,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "bdbe495c4ac770b2",
+  "active": "03e09195c0938226",
   "lastOpenFiles": [
+    "Networking Devices/computer network.md",
+    "image-7.webp",
+    "image-6.webp",
+    "image-5.webp",
     "image-4.webp",
     "image-3.webp",
     "image-2.webp",
     "Pasted image 20261215221216.png",
-    "Networking Devices/computer network.md",
     "Pasted image 20261215221156.png",
     "Pasted image 20261215221126.png",
     "image-1.webp",
-    "Pasted image 20261215221112.png",
-    "Pasted image 20261215221053.png",
-    "Pasted image 20261215220947.png",
-    "Pasted image 20261215220926.png",
     "Untitled.canvas",
     "Networking Devices",
     "Networking Devices.md",

@@ -5,18 +5,18 @@ what is nodes?
 ![](../image-1.webp)
  
 these are the network nodes which allows them to share the resources.
-
-
-Building a network
+  Building a network
 
 	these two pc here are the sample networks which they share the resources with        each other.
 	eg:
 	the pc1 shares the resources (image.png)  to the pc2.
 	here the pc1 is act as a server and the pc2 act as a clients
 	
-		
-		          
-==🟣**Servers and Clients**==
+ 
+
+
+                     🟣** Servers and Clients**==
+
 
 ![](../image-3.webp)
 
@@ -44,7 +44,14 @@ Switches have lot of interfaces or ports to connect many end hosts (usually 24)
 In switch not only pc connected there are alsot the many devices like printers laptops ect...
  *Do not provide connectivity between lans or over the network*
 
+                           ==🟣**ROUTER**== 
+*if the traffic wants to travel between the lan or over the internet the device called router is used.
+Routers has less network interfaces compared to switches. 
+![](../image-6.webp)
+if the pc1 wants the file from the server1 on the tokyo branch 
+1.first it sends the requests to the sw1
+2.switch1 sends the request to the R1
+3.The Router1 sents the request over the internet to reach the Router2 on the tokyo branch.
+4.then the r2 sents the request to the Sw2 the SRV1.
 
-
-
-
+![](../image-7.webp)
