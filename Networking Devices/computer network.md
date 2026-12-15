@@ -16,7 +16,8 @@ Building a network
 	
 		
 		          
-**Servers and Clients**
+==🟣**Servers and Clients**==
+
 ![](../image-3.webp)
 
 **A Client**
