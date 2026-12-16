@@ -44,4 +44,6 @@ here
 @the switches to pc and switches to router is use the straight through cable because the opposite pins connects together.
 @Meanwhile the (switches to switches ) (router to router) (pc to pc ) (firewall to router ) there are same pins for send and receive data , in this case the cross over cable is used.
 @so the connection between two routers is not possible in the copper straight through cables.
-\
+
+
+
