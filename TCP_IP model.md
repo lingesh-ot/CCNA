@@ -35,3 +35,20 @@ that later devided in to two protocols that are still used today.
 @TCP/IP became dominant over vendor-proprietary solutions at the time , because it was **published as a set of open protocols that the any vendor could implemenet**
 ![426](./image-43.webp)
 
+---------------------------------
+![](./image-44.webp)
+
+@ most of the networking standards are not developed by a single vendor ,they are developed by independent standard organisations ,with participates from engineers at many contries and many companies. there are two standards organisations in the world 
+
+![](./image-45.webp)
+1.IEEE->Institute of electrical and electronics engineers.
+*@they also specify how to format messages  to send them to another device over the medium*
+
+IETF->Internet Engineering Task Force![[image-46.webp|226]]
+@Open community that defines protocol used on the internet 
+-> they are tcp,ip,udp,http,dns etc...
+@ they also publishes standards in document called RFCs (Request For Commands)
+@the ieee and ietf defines the standards and the vendors like cisco , dlink are implement them.
+
+![](./image-47.webp)
+
