@@ -35,8 +35,13 @@ here
 @for 10baseT and 100BaseT use the 4 wires only 
 @meanwhile 1000BaseT and the 10GBase T use the all 8 pins for the data transmission. 
          ![544](./image-15.webp) 
+         ![](./image-17.webp)
 
 ![|635x322](./image-16.webp)
 @Full Duplex transmission means both the devices can send and receive the data at the same time.
 @There is no problem like Collission 
-
+@for this connection there cable is known as the  straight through cable.
+@the switches to pc and switches to router is use the straight through cable because the opposite pins connects together.
+@Meanwhile the (switches to switches ) (router to router) (pc to pc ) (firewall to router ) there are same pins for send and receive data , in this case the cross over cable is used.
+@so the connection between two routers is not possible in the copper straight through cables.
+\
