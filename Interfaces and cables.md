@@ -123,6 +123,7 @@ there are two types of the fiber optic cables
 @allows longer cable length than both the utp and the multi mode fiber.
 @more expensive.
 ![](./image-37.webp)
+![](./image-38.webp)
 
 
 
