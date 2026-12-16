@@ -159,4 +159,4 @@ there are two types of the fiber optic cables
 ![](./image-39.webp)
 
 
-
+![](./image-40.webp)
