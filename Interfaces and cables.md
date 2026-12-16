@@ -39,11 +39,57 @@ here
 
 ![|635x322](./image-16.webp)
 @Full Duplex transmission means both the devices can send and receive the data at the same time.
+
 @There is no problem like Collission 
+
 @for this connection there cable is known as the  straight through cable.
+
 @the switches to pc and switches to router is use the straight through cable because the opposite pins connects together.
-@Meanwhile the (switches to switches ) (router to router) (pc to pc ) (firewall to router ) there are same pins for send and receive data , in this case the cross over cable is used.
+
+@Meanwhile the (switches to switches ) (router to router) (pc to pc ) (firewall to router ) there are same pins for send and receive data , in this case the cross over cable is used.\
+
 @so the connection between two routers is not possible in the copper straight through cables.
 
+![](./image-18.webp)
+
+in the copper crossover cable the pins connected are like
+@1,2 ->3,6
+and the pins 
+@3,6 -> 1,2
+![](./image-20.webp)
+
+![](./image-21.webp)
 
 
+router firewall pc transfer data at 1&2 and receive data at 3&6
+switch is the only opposite devices of these .
+
+*the modern networks does't worry about straight through or cros over cable*
+because the newer networking devices including the features called (Auto MDIX)
+
+![](./image-22.webp)
+@Auto MDI-X allows devices to automatically detect which pins the neighbour is transmitting the data on.
+
+@and adjust themself what  pin to use for transmit and receive the data.
+
+@in modern days we dont need to worry about straight through or cross over cables.
+![](./image-23.webp)
+![](./image-24.webp)
+for the 10Gbase-T and 1000Base-T all 8 wires  are used.
+in this 8 pairs each pairs is bidirectional which was help them to transmit and receive the data on the high speed.
+![](./image-25.webp)
+in these 8 pairs they all are bidirectional.
+1->1
+2<-2
+3->3
+4<-4
+5->5
+6<-6
+7->7
+8<-8
+
+these are the thing we know about copper ethernet cables.
+
+--------------------------------------------------------------------------------
+
+there is a newer technology than the copper ethernet.
