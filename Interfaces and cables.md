@@ -125,5 +125,6 @@ there are two types of the fiber optic cables
 ![](./image-37.webp)
 ![](./image-38.webp)
 
+![](./image-39.webp)
 
 
