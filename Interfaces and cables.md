@@ -19,4 +19,6 @@ like (kbps.mbps,gbps etc..)
 ![447](./image-12.webp)
 
 **Ethernet standards**
-Defined in the 
+Defined in the IEEE 802.3 standard in 1983.
+IEEE-Institute of Electrical and Electronic Engineers.
+
