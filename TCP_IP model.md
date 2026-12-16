@@ -64,4 +64,5 @@ IETF->Internet Engineering Task Force![[image-46.webp|226]]
 
 ![](./image-48.webp)
 Local Network Layer -> using protocols like ethernet each device sends the message to the next device on the local network layer
+	![](./image-49.webp)
 	
