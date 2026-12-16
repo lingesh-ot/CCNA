@@ -93,3 +93,36 @@ these are the thing we know about copper ethernet cables.
 --------------------------------------------------------------------------------
 
 there is a newer technology than the copper ethernet.
+![](./image-26.webp)
+Fiber-Optic Connections 
+![](./image-27.webp)
+in this cisco router there is only 4->RJ-45 port 
+Remaining there are more ports on the Cisco Router they are for the fiber optic connections.
+in these interfaces on the devices like switches and the routers we can insert this called
+![205](./image-28.webp)this was called as the 
+SFP-> Small Form Factor Pluggable
+In this small form factor pluggable we can connects the cables called as the fiber optic cable.
+![474](./image-29.webp)
+these cables are called as the fiber optic cable.
+![](./image-30.webp)
+![](./image-31.webp)
+
+there are two types of the fiber optic cables
+1.Single Mode Fiber Optic Cable
+2.Multi Mode Fiber Optic Cable.
+
+![](./image-32.webp)
+@Core diameter is wider than the single mode fiber which allows multiple angles of light waves to enter the fiber glass core.![318](./image-34.webp)
+@allows longer cable than the UTP cables but shorter than the single mode fiber cable
+@cheaper than single mode fiber.
+
+![424](./image-35.webp)
+@Core diameter is narrower than the multi mode fiber.
+@lights enters at single angle.
+![433](./image-36.webp)
+@allows longer cable length than both the utp and the multi mode fiber.
+@more expensive.
+![](./image-37.webp)
+
+
+
