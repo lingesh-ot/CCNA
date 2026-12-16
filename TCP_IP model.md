@@ -1,3 +1,37 @@
 @internet protocol suit often it is called as the tcp/ip model
 @the family of protocol which makes the communication over the internet and the other network possible.
 ![](./image.webp)
+@A **protocol**  is a set of rules defining how data should be communicated between devices over a      network 
+@the "launguages"  that the computer used to communicate.
+
+@ since the early days of computer networking , there have been several attempts to define the functions needed for computers to communicate with each other.
+
+@in the older days the computer produces my apple mac cannot able to communicate the IBM server
+
+@ there have been several rules for specific organication that makes difficult to send data over the network.
+![](./image-41.webp)
+-------------------------------------------------
+
+
+@A **standard**  is an agreed upon specification that describes  how the data or technology should work .
+@With vendor neutral standards , devices of all types of companies , os can communicate with each other.
+![](./image-42.webp)
+
+
+**How Internet Began?**
+@Early work on computer networks that would evolve into today's internet began in the 1960s.
+@The US department of Defence's ARPA (Advanced Research Project Agency) funded ARPANET, which came online in 1969  to connect mainframes at universities and labs around the country.
+@ that time they orginally used a protocol called NCP  (Network Control Program)
+
+@Vint Cerf and Bob Khan  (Working at ARPA) began developing TCP(Transmission Control Program) in 1974.
+that later devided in to two protocols that are still used today.
+1.TCP (Transmission Control Protocol)
+2.IP (Internet protocol)
+
+@these two protocols from the foundation of the protocol suit known as TCP/IP today.
+
+@ARPANET fully switched to TCP/IP on janauary 1,1983.
+
+@TCP/IP became dominant over vendor-proprietary solutions at the time , because it was **published as a set of open protocols that the any vendor could implemenet**
+![426](./image-43.webp)
+

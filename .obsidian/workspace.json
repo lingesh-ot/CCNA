@@ -58,6 +58,16 @@
               "icon": "lucide-file",
               "title": "New tab"
             }
+          },
+          {
+            "id": "949c94c998bb830e",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
         "currentTab": 2
@@ -227,9 +237,12 @@
   },
   "active": "03c2e3afaca92fbb",
   "lastOpenFiles": [
+    "image-43.webp",
+    "TCP_IP model.md",
+    "image-42.webp",
+    "image-41.webp",
     "image.webp",
     "r.md",
-    "TCP_IP model.md",
     "s",
     "Jermy's IT Lab/computer network.md",
     "Internet Protocol Suit",
@@ -241,9 +254,6 @@
     "image-37.webp",
     "image-36.webp",
     "image-35.webp",
-    "image-34.webp",
-    "image-33.webp",
-    "image-32.webp",
     "Untitled.canvas",
     "Jermy's IT Lab",
     "Networking Devices.md",
