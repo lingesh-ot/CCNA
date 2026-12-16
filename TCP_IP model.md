@@ -51,4 +51,11 @@ IETF->Internet Engineering Task Force![[image-46.webp|226]]
 @the ieee and ietf defines the standards and the vendors like cisco , dlink are implement them.
 
 ![](./image-47.webp)
-
+* Network do a lot of jobs  to move a data from one computer to another .
+* Physical transmission of signals,local delivery on a lan , routing traffic between networks ,end to end conversation , applications etc..
+* A model let us group related jobs into the layers.
+  * each layer has specific role 
+  * Each layer uses the services of the layer below and provides services to the layer above.
+* protocols live (mostly) at one layer.
+* The model is a description , not a law
+* ->Diffrent textbooks /courses use slightly diffrent models (4 layer,5 layer etc..)
