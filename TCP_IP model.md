@@ -59,3 +59,8 @@ IETF->Internet Engineering Task Force![[image-46.webp|226]]
 * protocols live (mostly) at one layer.
 * The model is a description , not a law
 * ->Diffrent textbooks /courses use slightly diffrent models (4 layer,5 layer etc..)
+
+
+
+
+Local Network Layer -> using protocols like ethernet each device sends the message to the next device on the local network layer
