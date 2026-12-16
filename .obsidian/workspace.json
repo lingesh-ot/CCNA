@@ -36,17 +36,17 @@
             }
           },
           {
-            "id": "41bcf94b415296db",
+            "id": "03c2e3afaca92fbb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "r.md",
+                "file": "TCP_IP model.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "r"
+              "title": "TCP_IP model"
             }
           },
           {
@@ -225,11 +225,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "41bcf94b415296db",
+  "active": "03c2e3afaca92fbb",
   "lastOpenFiles": [
-    "Jermy's IT Lab/computer network.md",
+    "image.webp",
     "r.md",
-    "TCP_IP MODEL",
+    "TCP_IP model.md",
+    "s",
+    "Jermy's IT Lab/computer network.md",
+    "Internet Protocol Suit",
     "Jermy's IT Lab/image.webp",
     "Interfaces and cables.md",
     "image-40.webp",
