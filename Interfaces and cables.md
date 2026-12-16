@@ -21,4 +21,22 @@ like (kbps.mbps,gbps etc..)
 **Ethernet standards**
 Defined in the IEEE 802.3 standard in 1983.
 IEEE-Institute of Electrical and Electronic Engineers.
+								 ==🟣Ethernet Standards (Copper)==
+![](./image-13.webp)
+
+								   UTP Cables
+@ this utp stands for the unsheilded twisted pair
+here 
+1.Unsheilded means -> there is no metal protection for the cable inside in it .
+2.Twisted -> the cable inside they are twisted (because to protect against electromagnetic interference)
+![144](./image-14.webp) 
+@there are 8 pins in the RJ-45 connector and also there is 8 wires (copper) inside the cables.
+@for the data transfer not all the 8 pins or wires are used .
+@for 10baseT and 100BaseT use the 4 wires only 
+@meanwhile 1000BaseT and the 10GBase T use the all 8 pins for the data transmission. 
+         ![544](./image-15.webp) 
+
+![|635x322](./image-16.webp)
+@Full Duplex transmission means both the devices can send and receive the data at the same time.
+@There is no problem like Collission 
 
