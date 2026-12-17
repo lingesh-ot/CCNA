@@ -74,3 +74,5 @@ The thing that wants to know about the layer 2. is
 **Is Switch have mac address?**
 Yes—==**managed switches** have MAC addresses==, while **basic unmanaged switches** often don't need one (though some still have a label or internal ID)
 
+![](../image-51.webp)
+![](../image-52.webp)
