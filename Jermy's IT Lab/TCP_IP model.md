@@ -1,6 +1,6 @@
 @internet protocol suit often it is called as the tcp/ip model
 @the family of protocol which makes the communication over the internet and the other network possible.
-![](./image.webp)
+![](image.webp)
 @A **protocol**  is a set of rules defining how data should be communicated between devices over a      network 
 @the "launguages"  that the computer used to communicate.
 
@@ -9,13 +9,13 @@
 @in the older days the computer produces my apple mac cannot able to communicate the IBM server
 
 @ there have been several rules for specific organication that makes difficult to send data over the network.
-![](./image-41.webp)
+![](image-41.webp)
 -------------------------------------------------
 
 
 @A **standard**  is an agreed upon specification that describes  how the data or technology should work .
 @With vendor neutral standards , devices of all types of companies , os can communicate with each other.
-![](./image-42.webp)
+![](image-42.webp)
 
 
 **How Internet Began?**
@@ -33,14 +33,14 @@ that later devided in to two protocols that are still used today.
 @ARPANET fully switched to TCP/IP on janauary 1,1983.
 
 @TCP/IP became dominant over vendor-proprietary solutions at the time , because it was **published as a set of open protocols that the any vendor could implemenet**
-![426](./image-43.webp)
+![426](image-43.webp)
 
 ---------------------------------
-![](./image-44.webp)
+![](image-44.webp)
 
 @ most of the networking standards are not developed by a single vendor ,they are developed by independent standard organisations ,with participates from engineers at many contries and many companies. there are two standards organisations in the world 
 
-![](./image-45.webp)
+![](image-45.webp)
 1.IEEE->Institute of electrical and electronics engineers.
 *@they also specify how to format messages  to send them to another device over the medium*
 
@@ -50,7 +50,7 @@ IETF->Internet Engineering Task Force![[image-46.webp|226]]
 @ they also publishes standards in document called RFCs (Request For Commands)
 @the ieee and ietf defines the standards and the vendors like cisco , dlink are implement them.
 
-![](./image-47.webp)
+![](image-47.webp)
 * Network do a lot of jobs  to move a data from one computer to another .
 * Physical transmission of signals,local delivery on a lan , routing traffic between networks ,end to end conversation , applications etc..
 * A model let us group related jobs into the layers.
@@ -62,7 +62,7 @@ IETF->Internet Engineering Task Force![[image-46.webp|226]]
 
 
 
-![](./image-48.webp)
+![](image-48.webp)
 Local Network Layer -> using protocols like ethernet each device sends the message to the next device on the local network layer
-	![](./image-49.webp)
+	![](image-49.webp)
 	
