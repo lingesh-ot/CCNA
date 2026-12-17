@@ -67,6 +67,10 @@ Local Network Layer -> using protocols like ethernet each device sends the messa
 	![](image-49.webp)
 
 ![](../image-50.webp)
-The thing that wants to know about the layer 2. is 
+The thing that wants to know about the layer 2. is
+**Is Router have mac address?**
 @Even Router has the mac address for every interfaces they have.
 @Switch operates at this layer.
+**Is Switch have mac address?**
+Yes—==**managed switches** have MAC addresses==, while **basic unmanaged switches** often don't need one (though some still have a label or internal ID)
+
