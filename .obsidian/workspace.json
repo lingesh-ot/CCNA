@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Jermy's IT Lab/computer network.md",
+                "file": "Jermy's IT Lab/TCP_IP model.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "computer network"
+              "title": "TCP_IP model"
             }
           },
           {
@@ -237,11 +237,12 @@
   },
   "active": "03c2e3afaca92fbb",
   "lastOpenFiles": [
+    "image-50.webp",
+    "Jermy's IT Lab/computer network.md",
     "image.webp",
     "image 1.webp",
     "Jermy's IT Lab/TCP_IP model.md",
     "Jermy's IT Lab/Interfaces and cables.md",
-    "Jermy's IT Lab/computer network.md",
     "image-49.webp",
     "image-48.webp",
     "image-47.webp",
@@ -250,7 +251,6 @@
     "image-44.webp",
     "image-43.webp",
     "image-42.webp",
-    "image-41.webp",
     "r.md",
     "s",
     "Jermy's IT Lab/Internet Protocol Suit",
