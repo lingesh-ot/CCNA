@@ -76,3 +76,6 @@ Yes—==**managed switches** have MAC addresses==, while **basic unmanaged switc
 
 ![](../image-51.webp)
 ![](../image-52.webp)
+
+HTTP is the not the port level or the transport level it is the top layer .
+![](../image-54.webp)
