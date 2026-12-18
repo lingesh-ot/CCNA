@@ -83,3 +83,4 @@ HTTP is the not the port level or the transport level it is the top layer .
                           ==🟣Encapsulation & Decapsulation==
 
 
+![](../image-55.webp)
