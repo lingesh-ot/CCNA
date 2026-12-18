@@ -1,3 +1,4 @@
+
 @internet protocol suit often it is called as the tcp/ip model
 @the family of protocol which makes the communication over the internet and the other network possible.
 ![](image.webp)
@@ -78,4 +79,7 @@ Yes—==**managed switches** have MAC addresses==, while **basic unmanaged switc
 ![](../image-52.webp)
 
 HTTP is the not the port level or the transport level it is the top layer .
-![](../image-54.webp)
+![644](../image-54.webp)
+                          ==🟣Encapsulation & Decapsulation==
+
+
