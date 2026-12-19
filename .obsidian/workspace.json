@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Jermy's IT Lab/OSI_Model.md",
+                "file": "Jermy's IT Lab/Cisco_IOS_CLI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OSI_Model"
+              "title": "Cisco_IOS_CLI"
             }
           },
           {
@@ -237,8 +237,10 @@
   },
   "active": "03c2e3afaca92fbb",
   "lastOpenFiles": [
+    "image-61.webp",
+    "image-60.webp",
     "Jermy's IT Lab/TCP_IP model.md",
-    "Jermy's IT Lab/OSI_Model.md",
+    "Jermy's IT Lab/Cisco_IOS_CLI.md",
     "Jermy's IT Lab/computer network.md",
     "Jermy's IT Lab/Interfaces and cables.md",
     "Jermy's IT Lab/OSI_Model",
@@ -251,7 +253,6 @@
     "image-53.webp",
     "image-52.webp",
     "image-51.webp",
-    "image-50.webp",
     "r.md",
     "s",
     "Jermy's IT Lab/Internet Protocol Suit",
