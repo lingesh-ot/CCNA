@@ -20,3 +20,7 @@ Once we connected the computer to the device . to access the cli we need to use 
 ![](../image-64.webp)
  
 
+When we First Entered the CLI defaultly the setting was in the User-EXEC mode.
+in the user Exec mode the user can view something but not able to configure the device.
+@Also called as 'User Mode'
+
